@@ -63,4 +63,3 @@ To retrain, put the dataset CSV in `data/` and run `notebooks/training.ipynb`.
 - `src/predict.py`: model loading, rule signals, risk score
 - `models/model.pkl`: trained XGBoost model
 - `notebooks/training.ipynb`: EDA, training and comparison
- 
