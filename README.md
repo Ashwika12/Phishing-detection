@@ -39,7 +39,8 @@ XGBoost was chosen. Confusion matrix on the test set (47,074 URLs): 25,906 legit
 The rule score (0 to 100) adds up transparent warning signs: IP address instead of a domain (35), `@` symbol (25), high-risk TLD (20), many subdomains (15), no HTTPS (10), words like login/verify/secure (10), many hyphens in the domain (10), very long URL (10). These weights are hand-chosen heuristics, not learned. Levels: Low below 30, Medium 30 to 59, High 60 and above.
  
 ## Screenshots
-Add the two app screenshots here (a Low result and a High result).
+![Low risk example](low-risk.png)
+![High risk example](high-risk.png)
  
 ## Limitations
 - The model only sees the URL text. It never visits the page, so it is a warning signal, not a verdict.
